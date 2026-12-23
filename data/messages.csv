@@ -1,7 +1,7 @@
 id,topic,label,text,checked
 M001,late_arrival,Frustrated,Third time this month your technician hasn't shown up when you said he would. I took a day off for this.,no
 M002,late_arrival,Frustrated,You told me 8 to 10. It's 1:30. Does anybody there even look at the schedule?,no
-M003,late_arrival,Frustrated,So I sat at home all morning for nothing. Your office didn't bother to call.,no
+M003,late_arrival,Frustrated,So I sat at home all morning for nothing. Your office didn't bother to call.,yes
 M004,late_arrival,Frustrated,"this is ridiculous, the cake was supposed to be here before the party, not after everyone left",no
 M005,late_arrival,Frustrated,"I don't want another ""we're running behind"" text. Get someone here or stop taking my money.",no
 M006,late_arrival,Disappointed,"I had hoped the crew would be here by nine, since that was the time we agreed on. They came at noon.",no
@@ -10,11 +10,11 @@ M008,late_arrival,Disappointed,I picked your shop because the reviews said you w
 M009,late_arrival,Disappointed,We ended up starting dinner without the catering. Not what we'd pictured for the evening.,no
 M010,late_arrival,Disappointed,"I know things come up, but I was expecting at least a message that the plumber would be late.",no
 M011,late_arrival,Worried,The movers were due at 8 and I have to hand over the keys by noon. Will they make it?,no
-M012,late_arrival,Worried,"Hi, nobody is here yet and the water is still coming through the ceiling. How long do you think?",no
+M012,late_arrival,Worried,"Hi, nobody is here yet and the water is still coming through the ceiling. How long do you think?",yes
 M013,late_arrival,Worried,My flight is at 6 tonight and the car isn't back from your shop. Is there any chance it won't be ready?,no
 M014,late_arrival,Worried,I haven't heard from the driver and the medicine can't sit in the heat for long. Is everything ok?,no
 M015,late_arrival,Worried,Just checking the cake is still coming today? The guests get here at 4 and I'm getting nervous.,no
-M016,late_arrival,Pleased,The driver was running late but he called ahead twice. Really appreciated that.,no
+M016,late_arrival,Pleased,The driver was running late but he called ahead twice. Really appreciated that.,yes
 M017,late_arrival,Pleased,Your guy got here twenty minutes early and was done before lunch. Couldn't ask for more.,no
 M018,late_arrival,Pleased,Even with the snow you made it on time. Thank you!,no
 M019,late_arrival,Pleased,"thanks for squeezing us in after the delay, the kids loved the cake",no
@@ -33,7 +33,7 @@ M031,billing,Disappointed,The final bill came out quite a bit higher than the es
 M032,billing,Disappointed,I thought the discount from the flyer would apply. It's a shame it didn't.,no
 M033,billing,Disappointed,"We've been customers for six years, so the late fee over one day was a bit of a letdown.",no
 M034,billing,Disappointed,I expected an itemized invoice and got a single number. It doesn't tell me much.,no
-M035,billing,Disappointed,"The price was fair, I guess, but for that amount I thought the cleanup would be included.",no
+M035,billing,Disappointed,"The price was fair, I guess, but for that amount I thought the cleanup would be included.",yes
 M036,billing,Worried,I see two charges on my card and rent goes out tomorrow. Will one of them drop off before then?,no
 M037,billing,Worried,"Is the $1,900 final? I'm not sure I can cover that much this month.",no
 M038,billing,Worried,"I got a notice saying my account is past due, but I paid on the 3rd. Will this affect my credit?",no
@@ -58,7 +58,7 @@ M056,booking,Disappointed,"I was looking forward to Saturday, so it was sad to s
 M057,booking,Disappointed,We asked for the window table when we booked and were seated by the kitchen. Oh well.,no
 M058,booking,Disappointed,"I'd hoped to get in with Dana again, but I was booked with someone else.",no
 M059,booking,Disappointed,The first opening is in five weeks. I expected something sooner since I'm a regular.,no
-M060,booking,Disappointed,It said online that you had evening hours. I guess that isn't the case anymore.,no
+M060,booking,Disappointed,It said online that you had evening hours. I guess that isn't the case anymore.,yes
 M061,booking,Worried,I never got a confirmation email. Am I actually booked for tomorrow?,no
 M062,booking,Worried,Is there anything at all this week? The tooth is getting worse and I don't want to lose it.,no
 M063,booking,Worried,I need the inspection done before closing on the 14th. What happens if you can't fit me in?,no
@@ -99,7 +99,7 @@ M097,work_quality,Neutral,What kind of paint did you use in the hallway? I need 
 M098,work_quality,Neutral,Does the work come with a warranty?,no
 M099,work_quality,Neutral,The new faucet is installed. Please pick up the old one when you are in the area.,no
 M100,work_quality,Neutral,We would like the same finish on the second table.,no
-M101,refund,Frustrated,It's been a month. Where is my money?,no
+M101,refund,Frustrated,It's been a month. Where is my money?,yes
 M102,refund,Frustrated,"Your policy says 30 days, I came on day 12, and you still said no. That's theft in my book.",no
 M103,refund,Frustrated,I'm tired of being sent from one person to another. Just refund the order like you promised.,no
 M104,refund,Frustrated,Store credit? I don't want credit at a shop that sold me a broken lamp.,no
@@ -108,7 +108,7 @@ M106,refund,Disappointed,"I understand the policy, I just thought there might be
 M107,refund,Disappointed,I got back about half of what I paid. I had expected the full amount.,no
 M108,refund,Disappointed,The replacement has the same problem as the first one. I really wanted this to work out.,no
 M109,refund,Disappointed,It would have been nice to know the sale items were final before I bought three of them.,no
-M110,refund,Disappointed,I sent the jacket back unworn and still lost the shipping cost. I probably won't order again.,no
+M110,refund,Disappointed,I sent the jacket back unworn and still lost the shipping cost. I probably won't order again.,yes
 M111,refund,Worried,The tracking says the return was never delivered. Did I just lose $240?,no
 M112,refund,Worried,"Today is day 30. If I bring it in after work, is it going to be too late?",no
 M113,refund,Worried,I threw away the box. Does that mean I can't return it?,no
@@ -135,17 +135,17 @@ M133,communication,Disappointed,I'd have liked a bit more explanation before the
 M134,communication,Disappointed,"We told you about the birthday in advance. Nobody mentioned it on the day, which was a pity.",no
 M135,communication,Disappointed,I was told I'd get photos of the progress. I never did see any.,no
 M136,communication,Worried,I still don't have the results and nobody has called. Does that usually mean bad news?,no
-M137,communication,Worried,"Your voicemail says you're closed until further notice. You still have my mother's ring, right?",no
+M137,communication,Worried,"Your voicemail says you're closed until further notice. You still have my mother's ring, right?",yes
 M138,communication,Worried,I sent my documents to the address on your old card. Who has them now?,no
 M139,communication,Worried,"Please call me as soon as you can, I think I agreed to the wrong thing.",no
 M140,communication,Worried,I haven't heard back about the permit and the work is supposed to start Monday. Are we going to be fined?,no
 M141,communication,Pleased,Maria explained everything twice and never made me feel silly. Please tell her thanks.,no
 M142,communication,Pleased,You answered on a Sunday! I'm impressed.,no
-M143,communication,Pleased,It's nice to talk to a real person for once.,no
+M143,communication,Pleased,It's nice to talk to a real person for once.,yes
 M144,communication,Pleased,"your front desk always remembers my name, it makes my day",no
 M145,communication,Pleased,Thanks for the honest advice. You could have sold me a new one and you didn't.,no
 M146,communication,Neutral,Please use my work email from now on.,no
 M147,communication,Neutral,Who should I contact about a group order?,no
-M148,communication,Neutral,I left a message earlier today. It was about the size of the frame.,no
+M148,communication,Neutral,I left a message earlier today. It was about the size of the frame.,yes
 M149,communication,Neutral,Are you open on Memorial Day?,no
 M150,communication,Neutral,My phone number has changed. The new one ends in 0172.,no

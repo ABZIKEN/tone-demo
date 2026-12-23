@@ -5,8 +5,9 @@ Pleased or Neutral. When the model is not sure, it says "Needs human review".
 
 ![The demo page](page/screenshot.png)
 
-**Status.** The code, the messages and the first labels were drafted with an AI agent. The labels are drafts until a
-person checks them: set `checked` to `yes` in `data/messages.csv`, and [the report](results/report.md) shows the count.
+**Status.** The code, the messages and the first labels were drafted with an AI agent. So far a person has
+checked 10 of the 150 labels, picked because they looked debatable: 9 matched the draft, and one was settled by
+discussion. The other 140 are still drafts. The `checked` column in `data/messages.csv` tracks this.
 
 ## Results
 

@@ -2,7 +2,7 @@
 
 Written by `evaluate.py`. Do not edit by hand.
 
-**150 fictional messages, 6 topics. Labels checked by a person: 0 of 150.**
+**150 fictional messages, 6 topics. Labels checked by a person: 10 of 150.**
 
 This is a small synthetic test, so the numbers are only a first look. They say nothing about real customers.
 

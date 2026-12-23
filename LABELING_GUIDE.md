@@ -27,6 +27,8 @@ Signs of Disappointed: "I had hoped", "I expected", "it's a shame", softeners su
 
 - **Worried or Neutral?** A deadline alone is Neutral ("I need the order by Friday"). It becomes Worried when the
   message shows doubt or fear about the outcome ("Will it make it by Friday?").
+- **A question can be Worried without any fear words.** "You still have my mother's ring, right?" asks for
+  reassurance, so it is Worried. "Are you open on Memorial Day?" only asks for a fact, so it is Neutral.
 - **Worried or Disappointed?** Worried is about what may still happen. Disappointed is about what already happened.
 - **Polite words are not a label.** "Please" and "thanks" at the end of a complaint do not make it Pleased.
 - **Sarcasm:** label the meaning, not the literal words. "Great, another delay" is Frustrated.
