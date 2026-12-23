@@ -12,7 +12,8 @@ Without "working" the score falls to 0.36, without "Is" to 0.37.
 
 This is the worst kind of mistake here: an upset customer who would not be moved up the queue.
 
-**Why I think it happened:** TODO
+**Why I think it happened:** There are no angry words. Read literally, it is a fact and a question. On its own, "Is there an
+actual human working there?" scores 0.75 for Neutral. The model saw a plain question and missed that it is a reproach.
 
 ## 2. M118: praise read as Disappointed
 
@@ -31,4 +32,6 @@ on that phrase. Here the customer expected something bad and got something good,
 Written label: Frustrated. Embeddings: **Disappointed, 0.62**.
 Without "was" the score falls to 0.38, without "ridiculous," to 0.41.
 
-**Why I think it happened:** TODO
+**Why I think it happened:** The message has both signals: a broken expectation ("was supposed to be here") and anger
+("ridiculous"). "Ridiculous" appears in no other message, so the model had no example of it as a sign of anger. This is
+also the line where people may disagree, which is why the labeling guide has a rule for it.

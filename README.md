@@ -5,7 +5,7 @@ Pleased or Neutral. When the model is not sure, it says "Needs human review".
 
 ![The demo page](page/screenshot.png)
 
-**Status.** The code, the messages and the first labels were drafted with an AI agent. So far a person has
+**Status.** The code, the messages, the first labels and the error notes were drafted with an AI agent. So far a person has
 checked 10 of the 150 labels, picked because they looked debatable: 9 matched the draft, and one was settled by
 discussion. The other 140 are still drafts. The `checked` column in `data/messages.csv` tracks this.
 
