@@ -1,0 +1,11 @@
+id,possible_labels,text
+X01,Frustrated / Pleased,"The repair itself is great, but I'm still angry about how long it took you to call me back."
+X02,Disappointed / Pleased,Lovely cake. It just wasn't the flavor we ordered.
+X03,Frustrated / Disappointed,"I expected better from you, honestly."
+X04,Frustrated / Worried,You said it would be fixed by now and I have a newborn in a house with no heat.
+X05,Worried / Neutral,I need the order by Friday morning.
+X06,Frustrated / Pleased,"Oh great, another delay. You're really on a roll."
+X07,Disappointed / Neutral,The package arrived with one item missing.
+X08,Worried / Disappointed,I was told it would last ten years and it's already rusting. Will it hold through the winter?
+X09,Pleased / Neutral,"All done, you can close the ticket."
+X10,Frustrated / Neutral,Please don't send the same technician again.

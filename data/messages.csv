@@ -1,0 +1,151 @@
+id,topic,label,text,checked
+M001,late_arrival,Frustrated,Third time this month your technician hasn't shown up when you said he would. I took a day off for this.,no
+M002,late_arrival,Frustrated,You told me 8 to 10. It's 1:30. Does anybody there even look at the schedule?,no
+M003,late_arrival,Frustrated,So I sat at home all morning for nothing. Your office didn't bother to call.,no
+M004,late_arrival,Frustrated,"this is ridiculous, the cake was supposed to be here before the party, not after everyone left",no
+M005,late_arrival,Frustrated,"I don't want another ""we're running behind"" text. Get someone here or stop taking my money.",no
+M006,late_arrival,Disappointed,"I had hoped the crew would be here by nine, since that was the time we agreed on. They came at noon.",no
+M007,late_arrival,Disappointed,"The flowers arrived a day after the anniversary. They were nice, it just wasn't the same.",no
+M008,late_arrival,Disappointed,I picked your shop because the reviews said you were always on time. That wasn't how it went for us.,no
+M009,late_arrival,Disappointed,We ended up starting dinner without the catering. Not what we'd pictured for the evening.,no
+M010,late_arrival,Disappointed,"I know things come up, but I was expecting at least a message that the plumber would be late.",no
+M011,late_arrival,Worried,The movers were due at 8 and I have to hand over the keys by noon. Will they make it?,no
+M012,late_arrival,Worried,"Hi, nobody is here yet and the water is still coming through the ceiling. How long do you think?",no
+M013,late_arrival,Worried,My flight is at 6 tonight and the car isn't back from your shop. Is there any chance it won't be ready?,no
+M014,late_arrival,Worried,I haven't heard from the driver and the medicine can't sit in the heat for long. Is everything ok?,no
+M015,late_arrival,Worried,Just checking the cake is still coming today? The guests get here at 4 and I'm getting nervous.,no
+M016,late_arrival,Pleased,The driver was running late but he called ahead twice. Really appreciated that.,no
+M017,late_arrival,Pleased,Your guy got here twenty minutes early and was done before lunch. Couldn't ask for more.,no
+M018,late_arrival,Pleased,Even with the snow you made it on time. Thank you!,no
+M019,late_arrival,Pleased,"thanks for squeezing us in after the delay, the kids loved the cake",no
+M020,late_arrival,Pleased,The new arrival window texts are great. I knew exactly when to be home.,no
+M021,late_arrival,Neutral,The technician arrived at 11:15 instead of 10. Please update the work order.,no
+M022,late_arrival,Neutral,What is the arrival window for Thursday's delivery?,no
+M023,late_arrival,Neutral,"I will be home after 3 pm, so a later arrival works too.",no
+M024,late_arrival,Neutral,"If the driver is late, he can leave the boxes with the front desk.",no
+M025,late_arrival,Neutral,Our gate code changed to 4471. Please pass it on to whoever is coming tomorrow.,no
+M026,billing,Frustrated,You charged me twice again and now I'm supposed to wait ten days to get my own money back?,no
+M027,billing,Frustrated,"Nobody told me about a $75 ""service fee"". That is a sneaky way to do business.",no
+M028,billing,Frustrated,I've sent you the receipt four times. How many more times do I have to prove I paid?,no
+M029,billing,Frustrated,Fix this invoice. I'm not paying for hours your people spent sitting in the van.,no
+M030,billing,Frustrated,Your billing department is a joke. Every month there's a new mistake and it's never in my favor.,no
+M031,billing,Disappointed,The final bill came out quite a bit higher than the estimate. I wish someone had mentioned it earlier.,no
+M032,billing,Disappointed,I thought the discount from the flyer would apply. It's a shame it didn't.,no
+M033,billing,Disappointed,"We've been customers for six years, so the late fee over one day was a bit of a letdown.",no
+M034,billing,Disappointed,I expected an itemized invoice and got a single number. It doesn't tell me much.,no
+M035,billing,Disappointed,"The price was fair, I guess, but for that amount I thought the cleanup would be included.",no
+M036,billing,Worried,I see two charges on my card and rent goes out tomorrow. Will one of them drop off before then?,no
+M037,billing,Worried,"Is the $1,900 final? I'm not sure I can cover that much this month.",no
+M038,billing,Worried,"I got a notice saying my account is past due, but I paid on the 3rd. Will this affect my credit?",no
+M039,billing,Worried,"If the insurance doesn't cover this, do I owe all of it? I've been trying not to think about it.",no
+M040,billing,Worried,I may have typed the wrong card number. Is my appointment going to be cancelled?,no
+M041,billing,Pleased,"The invoice was exactly what you quoted. That almost never happens, so thank you.",no
+M042,billing,Pleased,Whoever fixed my bill yesterday did it in five minutes. Great service.,no
+M043,billing,Pleased,"I appreciate you splitting the payment for me, it made a big difference this month.",no
+M044,billing,Pleased,"got the refund this morning, that was quick!",no
+M045,billing,Pleased,Your invoices are so easy to read. My accountant says hi.,no
+M046,billing,Neutral,Please send the March invoice to our new accounting address.,no
+M047,billing,Neutral,"Do you take checks, or only cards?",no
+M048,billing,Neutral,The invoice number is 20418 and the amount is $312.50.,no
+M049,billing,Neutral,Can you add our tax ID to the bill before you send it?,no
+M050,billing,Neutral,I paid the deposit online today. The rest will come by bank transfer on Friday.,no
+M051,booking,Frustrated,Your website let me book Saturday and then you cancel on Friday night. Who runs this place?,no
+M052,booking,Frustrated,I have been on hold for 40 minutes just to move one appointment. Unbelievable.,no
+M053,booking,Frustrated,You gave my slot to someone else and acted like it was my fault.,no
+M054,booking,Frustrated,Stop rescheduling me. This is the fourth date and I'm done being polite about it.,no
+M055,booking,Frustrated,What is the point of a booking system if you ignore the bookings,no
+M056,booking,Disappointed,"I was looking forward to Saturday, so it was sad to see the class had been cancelled.",no
+M057,booking,Disappointed,We asked for the window table when we booked and were seated by the kitchen. Oh well.,no
+M058,booking,Disappointed,"I'd hoped to get in with Dana again, but I was booked with someone else.",no
+M059,booking,Disappointed,The first opening is in five weeks. I expected something sooner since I'm a regular.,no
+M060,booking,Disappointed,It said online that you had evening hours. I guess that isn't the case anymore.,no
+M061,booking,Worried,I never got a confirmation email. Am I actually booked for tomorrow?,no
+M062,booking,Worried,Is there anything at all this week? The tooth is getting worse and I don't want to lose it.,no
+M063,booking,Worried,I need the inspection done before closing on the 14th. What happens if you can't fit me in?,no
+M064,booking,Worried,Did I pick the wrong location? I can't tell from the page and the appointment is in an hour.,no
+M065,booking,Worried,My dog has to be groomed before the surgery on Monday. Please tell me you still have a place.,no
+M066,booking,Pleased,Booking online took me about a minute. Love it.,no
+M067,booking,Pleased,"You found me a spot the same day, I'm so grateful.",no
+M068,booking,Pleased,Thanks for moving my appointment without any fuss.,no
+M069,booking,Pleased,"The reminder text saved me, I had completely forgotten. Nice touch.",no
+M070,booking,Pleased,Glad I can finally pick my own stylist when I book!,no
+M071,booking,Neutral,I'd like to book a haircut for two people on the 21st.,no
+M072,booking,Neutral,Can I move my 2 pm appointment to 4 pm?,no
+M073,booking,Neutral,Please cancel my reservation for Sunday. No need to rebook.,no
+M074,booking,Neutral,How long does a first visit usually take?,no
+M075,booking,Neutral,We will be six people instead of four on Friday.,no
+M076,work_quality,Frustrated,The sink leaks worse than before you touched it. Did anyone even test it?,no
+M077,work_quality,Frustrated,You painted over the outlet covers. Who does that? Come back and fix it.,no
+M078,work_quality,Frustrated,Two weeks old and the brakes are screaming already. You people clearly rushed the job.,no
+M079,work_quality,Frustrated,I paid for a deep clean and there is still dog hair under the couch. Don't tell me it was done.,no
+M080,work_quality,Frustrated,My hair is orange. I asked for brown and your stylist told me I was imagining it.,no
+M081,work_quality,Disappointed,"The table looks fine from a distance, but the finish is rougher than the sample we saw.",no
+M082,work_quality,Disappointed,The bread used to be better. Today's loaf was dry and we didn't finish it.,no
+M083,work_quality,Disappointed,I was hoping the stain would come out completely. You can still see it in daylight.,no
+M084,work_quality,Disappointed,It's an okay haircut. It just isn't what we talked about.,no
+M085,work_quality,Disappointed,"The garden is tidy now, though half of what was on the list wasn't done.",no
+M086,work_quality,Worried,There's a burning smell near the panel since the repair. Is it safe to leave it on overnight?,no
+M087,work_quality,Worried,The crack in the wall seems longer than last week. Should I be concerned about the foundation?,no
+M088,work_quality,Worried,My daughter is allergic to nuts and the label on the cookies is missing. Were there any in them?,no
+M089,work_quality,Worried,The car pulls to the left since the service. I have a long drive tomorrow and I'm not sure I should take it.,no
+M090,work_quality,Worried,The tooth still hurts four days after the filling. Is that normal or did something go wrong?,no
+M091,work_quality,Pleased,The kitchen looks better than the pictures you showed us. We keep walking in just to look at it.,no
+M092,work_quality,Pleased,"Best sourdough in town, and I've tried them all.",no
+M093,work_quality,Pleased,The heater hasn't made a sound since you fixed it. Finally sleeping again!,no
+M094,work_quality,Pleased,"You even cleaned up the old mess behind the washer. Didn't expect that, thank you.",no
+M095,work_quality,Pleased,"not a scratch on the car, great job",no
+M096,work_quality,Neutral,The repair covers the back door only. The front door stays as it is.,no
+M097,work_quality,Neutral,What kind of paint did you use in the hallway? I need to match it.,no
+M098,work_quality,Neutral,Does the work come with a warranty?,no
+M099,work_quality,Neutral,The new faucet is installed. Please pick up the old one when you are in the area.,no
+M100,work_quality,Neutral,We would like the same finish on the second table.,no
+M101,refund,Frustrated,It's been a month. Where is my money?,no
+M102,refund,Frustrated,"Your policy says 30 days, I came on day 12, and you still said no. That's theft in my book.",no
+M103,refund,Frustrated,I'm tired of being sent from one person to another. Just refund the order like you promised.,no
+M104,refund,Frustrated,Store credit? I don't want credit at a shop that sold me a broken lamp.,no
+M105,refund,Frustrated,Every time I call about the refund I get a different excuse from you.,no
+M106,refund,Disappointed,"I understand the policy, I just thought there might be some flexibility for a gift.",no
+M107,refund,Disappointed,I got back about half of what I paid. I had expected the full amount.,no
+M108,refund,Disappointed,The replacement has the same problem as the first one. I really wanted this to work out.,no
+M109,refund,Disappointed,It would have been nice to know the sale items were final before I bought three of them.,no
+M110,refund,Disappointed,I sent the jacket back unworn and still lost the shipping cost. I probably won't order again.,no
+M111,refund,Worried,The tracking says the return was never delivered. Did I just lose $240?,no
+M112,refund,Worried,"Today is day 30. If I bring it in after work, is it going to be too late?",no
+M113,refund,Worried,I threw away the box. Does that mean I can't return it?,no
+M114,refund,Worried,The refund went to a card I closed last year. Can the money still reach me?,no
+M115,refund,Worried,I need that deposit back to pay the next place. Is there a chance it won't come this week?,no
+M116,refund,Pleased,"No questions asked, full refund. That's how it should be done.",no
+M117,refund,Pleased,Returned the shoes and got the right size the next day. Thank you so much!,no
+M118,refund,Pleased,I expected an argument about the return and got a smile instead.,no
+M119,refund,Pleased,The replacement works perfectly. Thanks for making it right.,no
+M120,refund,Pleased,"Your return label was already in the box, so thoughtful.",no
+M121,refund,Neutral,I would like to return order 5583. It is unopened.,no
+M122,refund,Neutral,Do refunds go back to the original card?,no
+M123,refund,Neutral,What is the address for returns?,no
+M124,refund,Neutral,I dropped the package off at the post office on Monday. Here is the receipt number.,no
+M125,refund,Neutral,Please exchange the medium for a large. The color can stay the same.,no
+M126,communication,Frustrated,I've left five voicemails. Is there an actual human working there?,no
+M127,communication,Frustrated,Don't tell me to check the website. I asked you a simple question and you brushed me off.,no
+M128,communication,Frustrated,The woman at the desk rolled her eyes at me. I won't be talked to like that.,no
+M129,communication,Frustrated,"You promised to call back ""within the hour"" on Tuesday. It is now Friday.",no
+M130,communication,Frustrated,Read my email before you answer it! That's the second copy-paste reply that has nothing to do with my question.,no
+M131,communication,Disappointed,I sent a question last week and didn't hear back. I ended up going somewhere else.,no
+M132,communication,Disappointed,"The new staff are polite, but it doesn't feel like the place we used to come to.",no
+M133,communication,Disappointed,I'd have liked a bit more explanation before the work started.,no
+M134,communication,Disappointed,"We told you about the birthday in advance. Nobody mentioned it on the day, which was a pity.",no
+M135,communication,Disappointed,I was told I'd get photos of the progress. I never did see any.,no
+M136,communication,Worried,I still don't have the results and nobody has called. Does that usually mean bad news?,no
+M137,communication,Worried,"Your voicemail says you're closed until further notice. You still have my mother's ring, right?",no
+M138,communication,Worried,I sent my documents to the address on your old card. Who has them now?,no
+M139,communication,Worried,"Please call me as soon as you can, I think I agreed to the wrong thing.",no
+M140,communication,Worried,I haven't heard back about the permit and the work is supposed to start Monday. Are we going to be fined?,no
+M141,communication,Pleased,Maria explained everything twice and never made me feel silly. Please tell her thanks.,no
+M142,communication,Pleased,You answered on a Sunday! I'm impressed.,no
+M143,communication,Pleased,It's nice to talk to a real person for once.,no
+M144,communication,Pleased,"your front desk always remembers my name, it makes my day",no
+M145,communication,Pleased,Thanks for the honest advice. You could have sold me a new one and you didn't.,no
+M146,communication,Neutral,Please use my work email from now on.,no
+M147,communication,Neutral,Who should I contact about a group order?,no
+M148,communication,Neutral,I left a message earlier today. It was about the size of the frame.,no
+M149,communication,Neutral,Are you open on Memorial Day?,no
+M150,communication,Neutral,My phone number has changed. The new one ends in 0172.,no

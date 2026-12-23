@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Message tone demo</title>
+<style>
+:root { color-scheme: light dark;
+  --bg: light-dark(#f3f5f7, #14181d); --card: light-dark(#fff, #1d232a); --ink: light-dark(#1b2530, #e6ebf0);
+  --soft: light-dark(#566473, #9dabb9); --line: light-dark(#d5dce3, #35404b); --accent: light-dark(#1f5f8b, #7dbbe6);
+  --pick: light-dark(#e3eef6, #24394a); }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1rem/1.5 system-ui, sans-serif; }
+main { max-width: 70rem; margin: auto; padding: 1.5rem 1rem 3rem; }
+h1 { font-size: 1.5rem; margin: 0; }
+h2 { font-size: 1rem; margin: 0 0 .5rem; }
+p { margin: .25rem 0; }
+.soft { color: var(--soft); }
+.notice { border-left: 4px solid var(--accent); padding: .25rem .75rem; margin: 1rem 0; }
+.controls { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin-bottom: 1rem; }
+select, button { font: inherit; accent-color: var(--accent); }
+select { padding: .3rem .5rem; }
+.columns { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: .5rem; padding: 1rem; margin-bottom: 1rem; }
+ul { list-style: none; margin: 0; padding: 0; }
+#list { max-height: 34rem; overflow-y: auto; border: 1px solid var(--line); border-radius: .5rem; background: var(--card); }
+#list li + li { border-top: 1px solid var(--line); }
+#list button { width: 100%; padding: .65rem .9rem; border: 0; background: none; color: inherit; text-align: left; cursor: pointer; }
+#list button:hover, #list button[aria-current=true] { background: var(--pick); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+blockquote { margin: 0 0 1rem; font-size: 1.15rem; overflow-wrap: anywhere; }
+#result { font-size: 1.6rem; font-weight: 650; margin: 0; }
+fieldset { border: 0; padding: 0; margin: 1rem 0; }
+legend { font-weight: 600; padding: 0; }
+label { display: inline-block; padding: .2rem 0; }
+fieldset label { margin-right: 1rem; }
+#queue li { padding: .4rem 0; border-top: 1px solid var(--line); }
+@media (max-width: 45rem) { .columns { grid-template-columns: minmax(0, 1fr); } #list { max-height: 16rem; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Which messages need a personal reply first?</h1>
+<p class="soft">Pick a message, see how it reads to the model, then decide for yourself.</p>
+<p class="notice"><strong>All messages are fictional.</strong> The label describes the wording, not what the writer feels.
+The model is often wrong. You make the decision.</p>
+<div class="controls">
+  <label>Topic <select id="topic"></select></label>
+  <label>Model <select id="model"></select></label>
+</div>
+<div class="columns">
+  <ul id="list" aria-label="Messages"></ul>
+  <div>
+    <section class="card" aria-live="polite">
+      <blockquote id="text"></blockquote>
+      <p id="result"></p>
+      <p id="detail" class="soft"></p>
+      <form id="form">
+        <fieldset><legend>Your label</legend><div id="choices"></div></fieldset>
+        <label><input type="checkbox" id="flag"> Put at the top of the follow-up queue</label>
+      </form>
+      <p id="written" class="soft"></p>
+    </section>
+    <section class="card">
+      <h2>Follow-up queue</h2>
+      <p id="empty" class="soft">Nothing here yet. Tick the box above to add a message.</p>
+      <ul id="queue"></ul>
+    </section>
+  </div>
+</div>
+<p class="soft">Predictions were computed in advance by models that never saw the message's topic.
+The score is not a probability. Your choices stay on this page and disappear when you reload it.</p>
+</main>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+const { labels, messages } = JSON.parse(document.getElementById("data").textContent);
+const REVIEW = "Needs human review";
+const $ = id => document.getElementById(id);
+const choice = {}, queue = new Set();   // what the visitor decided, by message id
+let current;
+
+const nice = s => (s[0].toUpperCase() + s.slice(1)).replace("_", " ");
+const option = (value, text) => new Option(text, value);
+$("topic").append(...[...new Set(messages.map(m => m.topic))].map(t => option(t, nice(t))));
+$("model").append(...Object.keys(messages[0].models).reverse().map(m => option(m, m)));
+$("choices").append(...labels.map(name => {
+  const label = document.createElement("label"), radio = document.createElement("input");
+  radio.type = "radio"; radio.name = "label"; radio.value = name;
+  label.append(radio, " " + name);
+  return label;
+}));
+
+function showList() {
+  const shown = messages.filter(m => m.topic === $("topic").value);
+  $("list").replaceChildren(...shown.map(m => {
+    const li = document.createElement("li"), button = document.createElement("button");
+    button.textContent = m.text;
+    button.dataset.id = m.id;
+    button.onclick = () => { current = m; showMessage(); };
+    li.append(button);
+    return li;
+  }));
+  current = shown[0];
+  showMessage();
+}
+
+function showMessage() {
+  const { answer, top_label, score } = current.models[$("model").value];
+  for (const b of $("list").querySelectorAll("button")) b.setAttribute("aria-current", b.dataset.id === current.id);
+  $("text").textContent = current.text;
+  $("result").textContent = answer === REVIEW ? REVIEW : "Reads as: " + answer;
+  $("detail").textContent = answer === REVIEW
+    ? `The model was not sure enough. Closest label: ${top_label}, score ${score.toFixed(2)}.`
+    : `Score ${score.toFixed(2)}.`;
+  for (const r of $("form").elements.label) r.checked = r.value === choice[current.id];
+  $("flag").checked = queue.has(current.id);
+  showDecision();
+}
+
+function showDecision() {
+  // the written label appears only after the visitor has chosen, so it does not steer them
+  $("written").textContent = choice[current.id] ? `Label in the data set: ${current.label}. Message ${current.id}.` : "";
+  $("empty").hidden = queue.size > 0;
+  $("queue").replaceChildren(...[...queue].map(id => {
+    const li = document.createElement("li");
+    li.textContent = (choice[id] ? choice[id] + ": " : "") + messages.find(m => m.id === id).text;
+    return li;
+  }));
+}
+
+$("form").onchange = () => {
+  const picked = $("form").elements.label.value;
+  if (picked) choice[current.id] = picked;
+  if ($("flag").checked) queue.add(current.id); else queue.delete(current.id);
+  showDecision();
+};
+$("topic").onchange = showList;
+$("model").onchange = showMessage;
+showList();
+</script>
+</body>
+</html>
