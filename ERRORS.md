@@ -21,7 +21,8 @@ This is the worst kind of mistake here: an upset customer who would not be moved
 Written label: Pleased. Embeddings: **Disappointed, 0.78**.
 Without "expected" the score falls to 0.38.
 
-**Why I think it happened:** TODO
+**Why I think it happened:** In the training messages, "I expected" usually meant disappointment, so the model leaned
+on that phrase. Here the customer expected something bad and got something good, and the model missed that reversal.
 
 ## 3. M004: Frustrated or Disappointed?
 
